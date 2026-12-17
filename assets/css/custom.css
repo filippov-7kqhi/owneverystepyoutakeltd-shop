@@ -1,0 +1,36 @@
+/* Small additions that sit alongside the Tailwind utilities in index.html */
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+:focus-visible {
+  outline: 3px solid #0c2352;
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+.on-dark :focus-visible {
+  outline-color: #ffc921;
+}
+
+dialog::backdrop {
+  background: rgba(10, 31, 71, 0.6);
+}
+
+html.modal-open {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
